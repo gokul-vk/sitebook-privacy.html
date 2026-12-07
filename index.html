@@ -5,37 +5,85 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Privacy Policy - SiteBook</title>
 <style>
-  body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; line-height: 1.6; max-width: 760px; margin: 0 auto; padding: 20px; color: #1f2937; background: #f9fafb; }
-  .card { background: #fff; padding: 24px; border-radius: 12px; box-shadow: 0 2px 8px rgba(0,0,0,0.06); }
-  h1 { color: #111827; border-bottom: 3px solid #F5B400; padding-bottom: 8px; }
-  h2 { color: #1f2937; margin-top: 22px; font-size: 18px; }
-  p, li { font-size: 15px; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    background: #0f141d;
+    color: #e2e8f0;
+    line-height: 1.7;
+    margin: 0;
+    padding: 20px;
+  }
+  .wrap {
+    max-width: 760px;
+    margin: 0 auto;
+    background: #181f2b;
+    border: 1px solid #2d3748;
+    border-radius: 16px;
+    padding: 24px;
+  }
+  h1 { color: #f5b400; margin-top: 0; font-size: 24px; }
+  h2 { color: #fbbf24; font-size: 17px; margin-top: 22px; border-bottom: 1px solid #2d3748; padding-bottom: 6px; }
+  p, li { font-size: 14px; color: #cbd5e1; }
+  ul { padding-left: 20px; }
+  .box {
+    background: #0f141d;
+    border-left: 3px solid #22c55e;
+    padding: 12px 14px;
+    border-radius: 8px;
+    margin: 12px 0;
+  }
+  a { color: #f5b400; }
 </style>
 </head>
 <body>
-<div class="card">
-  <h1>Privacy Policy for SiteBook</h1>
-  <p><strong>Effective Date:</strong> December 2026</p>
-  <p><strong>SiteBook</strong> is an offline-first construction site management application designed for site supervisors and engineers. We respect your privacy and are committed to protecting it.</p>
+  <div class="wrap">
+    <h1>Privacy Policy — SiteBook</h1>
+    <p><strong>Effective Date:</strong> December 2026<br>
+    <strong>App Name:</strong> SiteBook (com.sitebook.assistant)<br>
+    <strong>Developer Contact:</strong> <a href="mailto:shreeinfotechgo@gmail.com">shreeinfotechgo@gmail.com</a></p>
 
-  <h2>1. Information We Collect</h2>
-  <p><strong>We do not collect, store, or transmit any personal or business data.</strong> SiteBook operates 100% offline. All projects, accounts, labour attendance, measurements, and site photos are stored exclusively on your device's local storage.</p>
+    <p>SiteBook ("we", "our", or "the App") is a construction site management and accounting assistant designed for contractors, engineers, and supervisors. We respect your privacy and are committed to protecting your personal and business data.</p>
 
-  <h2>2. Permissions Used</h2>
-  <ul>
-    <li><strong>Camera:</strong> Used only when you choose to take site progress photos inside the app.</li>
-    <li><strong>Storage / Photos:</strong> Used only to select site images or export/restore your local JSON backup files.</li>
-  </ul>
+    <h2>1. Information We Collect</h2>
+    <ul>
+      <li><strong>Account Information (Optional):</strong> If you choose to sign up or log in for Cloud Sync, we collect your Email Address and Password via Google Firebase Authentication. You may also use the app completely offline without creating an account.</li>
+      <li><strong>Construction &amp; Accounting Records:</strong> Project sites, labour attendance, material/vehicle bills, suspense entries, measurement book (M-Book), daily progress reports (DPR), and reminders that you enter into the app.</li>
+      <li><strong>Site Photos (Local Only):</strong> Photos captured or selected in the Site Photos module are stored <strong>strictly on your device's local storage</strong> and are never uploaded to our cloud servers.</li>
+    </ul>
 
-  <h2>3. Third-Party Services & Ads</h2>
-  <p>SiteBook does not contain third-party advertisements, analytics trackers, or cloud servers. Sharing reports via WhatsApp, Email, or PDF Print is initiated solely by you using your device's built-in apps.</p>
+    <h2>2. How We Use Your Data</h2>
+    <ul>
+      <li>To store, organize, and calculate your construction site accounts, weekly labour salaries, and PDF reports.</li>
+      <li>To synchronize your records securely across your devices using your personal Google Firebase account when logged in.</li>
+      <li>We <strong>do not</strong> sell, rent, or share your personal or financial data with third-party advertisers or data brokers.</li>
+    </ul>
 
-  <h2>4. Data Deletion</h2>
-  <p>Since all data is stored locally on your device, you can delete individual records inside the app or clear all data at any time by uninstalling the application.</p>
+    <h2>3. Permissions Used</h2>
+    <ul>
+      <li><strong>Camera (On-Demand):</strong> Requested only when you choose to take a site photo inside the Site Photos feature.</li>
+      <li><strong>Internet Access:</strong> Used only for optional Firebase Authentication and Cloud Data Sync.</li>
+    </ul>
 
-  <h2>5. Contact Us</h2>
-  <p>If you have any questions or feedback regarding this Privacy Policy, please contact us at:<br>
-  <strong>Email:</strong> shreeinfotechgo@gmail.com</p>
-</div>
+    <h2>4. Data Security</h2>
+    <p>All cloud communication is encrypted in transit using HTTPS/TLS. Your cloud database records are isolated per user ID (UID) using strict Firebase Security Rules so that only your authenticated account can read or write your data.</p>
+
+    <h2>5. Data &amp; Account Deletion</h2>
+    <div class="box">
+      <p style="margin:0;"><strong>How to delete your account and cloud data:</strong></p>
+      <ul style="margin:8px 0 0;">
+        <li><strong>In-App:</strong> Open SiteBook &rarr; Go to <em>Settings</em> &rarr; Tap <em>Delete Account</em>. This permanently deletes your Firebase Authentication account and all synced cloud records immediately.</li>
+        <li><strong>By Email:</strong> If you have uninstalled the app, email <a href="mailto:shreeinfotechgo@gmail.com">shreeinfotechgo@gmail.com</a> from your registered email address with the subject <em>"Delete SiteBook Account"</em>. We will permanently delete your account and data within 7 days.</li>
+      </ul>
+    </div>
+
+    <h2>6. Children's Privacy</h2>
+    <p>SiteBook is intended for business and construction management use and is not directed to children under the age of 13.</p>
+
+    <h2>7. Changes to This Policy</h2>
+    <p>We may update this Privacy Policy from time to time. Any changes will be posted on this page with an updated effective date.</p>
+
+    <h2>8. Contact Us</h2>
+    <p>If you have any questions or requests regarding this Privacy Policy, please contact us at <a href="mailto:shreeinfotechgo@gmail.com">shreeinfotechgo@gmail.com</a>.</p>
+  </div>
 </body>
 </html>
