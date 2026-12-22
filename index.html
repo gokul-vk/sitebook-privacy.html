@@ -1,119 +1,271 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Privacy Policy - SiteBook</title>
-<style>
-  * { box-sizing: border-box; }
-  body {
-    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-    background: #0f141d;
-    color: #e2e8f0;
-    line-height: 1.7;
-    margin: 0;
-    padding: 16px;
-  }
-  .wrap {
-    max-width: 760px;
-    margin: 0 auto;
-    background: #181f2b;
-    border: 1px solid #2d3748;
-    border-top: 3px solid #f5b400;
-    border-radius: 16px;
-    padding: 24px 20px;
-  }
-  .hdr {
-    display: flex;
-    align-items: center;
-    gap: 12px;
-    margin-bottom: 14px;
-  }
-  h1 { color: #f5b400; margin: 0; font-size: 22px; }
-  .sub { font-size: 12px; color: #94a3b8; }
-  h2 {
-    color: #fbbf24;
-    font-size: 16px;
-    margin-top: 22px;
-    border-bottom: 1px solid #2d3748;
-    padding-bottom: 6px;
-  }
-  p, li { font-size: 14px; color: #cbd5e1; }
-  ul { padding-left: 20px; }
-  .box {
-    background: #0f141d;
-    border-left: 3px solid #22c55e;
-    padding: 12px 14px;
-    border-radius: 8px;
-    margin: 12px 0;
-  }
-  a { color: #f5b400; word-break: break-all; }
-  .footer {
-    margin-top: 24px;
-    padding-top: 12px;
-    border-top: 1px solid #2d3748;
-    font-size: 12px;
-    color: #94a3b8;
-    text-align: center;
-  }
-</style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Privacy Policy &amp; Account Deletion — SiteBook</title>
+  <style>
+    :root {
+      --bg: #0f141d;
+      --card: #161d29;
+      --card2: #1e2736;
+      --text: #e5e7eb;
+      --muted: #9ca3af;
+      --gold: #f5b400;
+      --green: #22c55e;
+      --red: #ef4444;
+      --border: #2a3444;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+      padding: 20px 14px 48px;
+    }
+    .wrap { max-width: 820px; margin: 0 auto; }
+    header {
+      background: linear-gradient(145deg, #161d29, #1d2636);
+      border: 1px solid rgba(245, 180, 0, 0.4);
+      border-radius: 16px;
+      padding: 24px 20px;
+      margin-bottom: 18px;
+    }
+    .badge {
+      display: inline-block;
+      font-size: 12px;
+      font-weight: 700;
+      color: #111827;
+      background: var(--gold);
+      padding: 3px 10px;
+      border-radius: 999px;
+      margin-bottom: 10px;
+    }
+    h1 { font-size: 24px; color: #ffffff; margin-bottom: 6px; }
+    .meta { font-size: 13px; color: var(--muted); }
+    .nav-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 14px;
+    }
+    .nav-links a {
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--gold);
+      text-decoration: none;
+      background: var(--card2);
+      border: 1px solid var(--border);
+      padding: 6px 12px;
+      border-radius: 8px;
+    }
+    section {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 20px;
+      margin-bottom: 14px;
+    }
+    h2 {
+      font-size: 18px;
+      color: var(--gold);
+      margin-bottom: 10px;
+      padding-bottom: 6px;
+      border-bottom: 1px solid var(--border);
+    }
+    h3 { font-size: 15px; color: #ffffff; margin: 14px 0 6px; }
+    p { font-size: 14px; color: var(--text); margin-bottom: 10px; }
+    ul, ol { padding-left: 20px; margin-bottom: 10px; font-size: 14px; }
+    li { margin-bottom: 6px; }
+    .highlight {
+      background: var(--card2);
+      border-left: 4px solid var(--gold);
+      padding: 12px 14px;
+      border-radius: 8px;
+      margin: 12px 0;
+      font-size: 13.5px;
+    }
+    .delete-section {
+      border: 1px solid rgba(239, 68, 68, 0.55);
+    }
+    .delete-section h2 { color: #f87171; }
+    .btn-del {
+      display: inline-block;
+      margin-top: 8px;
+      padding: 11px 18px;
+      background: var(--red);
+      color: #ffffff;
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 14px;
+      border-radius: 10px;
+    }
+    .btn-mail {
+      color: var(--gold);
+      text-decoration: none;
+      font-weight: 700;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 10px 0;
+      font-size: 13px;
+    }
+    th, td {
+      text-align: left;
+      padding: 9px 10px;
+      border: 1px solid var(--border);
+      vertical-align: top;
+    }
+    th { background: var(--card2); color: var(--gold); }
+    footer {
+      text-align: center;
+      font-size: 12px;
+      color: var(--muted);
+      margin-top: 22px;
+    }
+  </style>
 </head>
 <body>
   <div class="wrap">
-    <div class="hdr">
-      <div>
-        <h1>Privacy Policy — SiteBook</h1>
-        <div class="sub">Construction Site Assistant • Package: com.sitebook.assistant</div>
+    <header>
+      <span class="badge">SiteBook — Civil Site Manager</span>
+      <h1>Privacy Policy &amp; Account Deletion</h1>
+      <p class="meta">
+        Package: <strong>com.sitebook.assistant</strong> &bull;
+        Effective Date: <strong>December 22, 2026</strong> &bull;
+        Contact: <a class="btn-mail" href="mailto:shreeinfotechgo@gmail.com">shreeinfotechgo@gmail.com</a>
+      </p>
+      <div class="nav-links">
+        <a href="#data-collected">Data Collected</a>
+        <a href="#permissions">Permissions</a>
+        <a href="#security">Security</a>
+        <a href="#delete-account">Delete Account &amp; Data</a>
+        <a href="#contact">Contact</a>
       </div>
-    </div>
+    </header>
 
-    <p><strong>Effective Date:</strong> December 2026<br>
-    <strong>Support Email:</strong> <a href="mailto:shreeinfotechgo@gmail.com">shreeinfotechgo@gmail.com</a></p>
+    <section>
+      <h2>1. Introduction</h2>
+      <p>
+        <strong>SiteBook</strong> ("we", "our", or "the app") is a construction site management and civil engineering calculation application designed for site supervisors, civil engineers, and contractors. We respect your privacy and are committed to protecting your personal and business data.
+      </p>
+      <div class="highlight">
+        <strong>Offline-First Design:</strong> SiteBook works completely offline without creating an account. Cloud Sync is strictly optional and only activates if you choose to sign in with an email address.
+      </div>
+    </section>
 
-    <p>SiteBook ("we", "our", or "the App") is a construction site management and accounting assistant for contractors, engineers, and supervisors. We respect your privacy and are committed to protecting your personal and business records.</p>
+    <section id="data-collected">
+      <h2>2. Information We Collect &amp; How It Is Used</h2>
+      <p>We only collect the minimum data required for app functionality:</p>
+      <table>
+        <thead>
+          <tr>
+            <th>Data Type</th>
+            <th>When Collected</th>
+            <th>Purpose</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Email Address &amp; Authentication Credentials</strong></td>
+            <td>Only if you voluntarily create an account or sign in for Cloud Sync.</td>
+            <td>Account authentication, password reset, and syncing your SiteBook backup across your own devices.</td>
+          </tr>
+          <tr>
+            <td><strong>User-Entered Site &amp; Ledger Records</strong><br>(Sites, M-Book, Labour, Materials, Accounts, Suspense, Personal Ledgers, DPR)</td>
+            <td>Stored locally on your device by default. Synced to your private cloud account only when signed in.</td>
+            <td>Core app functionality, PDF report generation, and multi-device backup/restore.</td>
+          </tr>
+          <tr>
+            <td><strong>Site Progress Photos</strong></td>
+            <td>Only when you capture or select a photo inside the Site Photos / DPR module.</td>
+            <td>Stored locally on your device (IndexedDB) for your site progress documentation. Photos are not uploaded to external advertising servers.</td>
+          </tr>
+        </tbody>
+      </table>
+      <p>
+        <strong>No Ads &amp; No Data Selling:</strong> SiteBook does <strong>not</strong> display third-party advertisements, does <strong>not</strong> sell or rent your data, and does <strong>not</strong> share your personal or financial records with third-party marketers.
+      </p>
+    </section>
 
-    <h2>1. Information We Collect</h2>
-    <ul>
-      <li><strong>Account Information (Optional):</strong> If you choose to create an account for Cloud Sync, we collect your Email Address and Password via Google Firebase Authentication. You can also use SiteBook completely offline without logging in.</li>
-      <li><strong>Site &amp; Accounting Data:</strong> Project sites, labour attendance, weekly payroll, material/vehicle bills, suspense passbook, measurement book (M-Book), daily progress reports (DPR), and reminders entered by you.</li>
-      <li><strong>Site Photos (Local Storage Only):</strong> Photos taken or selected in the Site Photos section are stored <strong>only on your device</strong> and are never uploaded to our cloud servers.</li>
-    </ul>
-
-    <h2>2. How We Use Your Data</h2>
-    <ul>
-      <li>To calculate and organize your construction accounts, weekly labour wages, material credits, and printable PDF reports.</li>
-      <li>To securely synchronize your records across your devices via your personal Firebase account when signed in.</li>
-      <li>We <strong>never</strong> sell, rent, or share your personal or financial data with third-party advertisers.</li>
-    </ul>
-
-    <h2>3. Permissions Used</h2>
-    <ul>
-      <li><strong>Camera (On-Demand):</strong> Requested only when you choose to capture a site photo.</li>
-      <li><strong>Internet Access:</strong> Used only for optional Firebase Authentication and Cloud Sync.</li>
-    </ul>
-
-    <h2>4. Data Security</h2>
-    <p>All cloud sync traffic is encrypted via HTTPS/TLS. Your cloud database records are isolated per user ID (UID) using strict Firebase Security Rules so only your authenticated account can access your data.</p>
-
-    <h2>5. Account &amp; Data Deletion</h2>
-    <div class="box">
-      <p style="margin:0;"><strong>How to permanently delete your account and cloud data:</strong></p>
-      <ul style="margin:8px 0 0;">
-        <li><strong>Inside the App:</strong> Open SiteBook &rarr; Go to <em>Settings</em> &rarr; Tap <em>Delete Account</em>. This immediately and permanently removes your Firebase account and all synced cloud records.</li>
-        <li><strong>Via Email:</strong> If you have uninstalled the app, email <a href="mailto:shreeinfotechgo@gmail.com">shreeinfotechgo@gmail.com</a> from your registered email with the subject <em>"Delete SiteBook Account"</em>. We will permanently delete your data within 7 days.</li>
+    <section id="permissions">
+      <h2>3. Device Permissions Used</h2>
+      <ul>
+        <li><strong>Internet &amp; Network State (<code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code>):</strong> Used solely for optional Cloud Sync login, backup synchronization, and opening support/policy links.</li>
+        <li><strong>Camera (<code>CAMERA</code>):</strong> Used only when you choose to take a construction site progress photo inside the app.</li>
+        <li><strong>Biometric Hardware (<code>USE_BIOMETRIC</code>):</strong> Used only if you enable Fingerprint / Face App Lock. Biometric verification is handled entirely by the Android operating system; SiteBook never accesses, reads, or stores your fingerprint or facial data.</li>
+        <li><strong>Notifications (<code>POST_NOTIFICATIONS</code>):</strong> Used only for local reminders and alerts set by you.</li>
       </ul>
-    </div>
+    </section>
 
-    <h2>6. Children's Privacy</h2>
-    <p>SiteBook is built for construction and business use and is not directed to children under the age of 13.</p>
+    <section id="security">
+      <h2>4. Data Storage, Encryption &amp; Third-Party Services</h2>
+      <ul>
+        <li><strong>Local Storage:</strong> All offline data is stored privately inside your device's application sandbox. You may also export optional password-protected <strong>AES-256 Encrypted JSON Backups</strong>.</li>
+        <li><strong>Encrypted Transit:</strong> All optional Cloud Sync communication is encrypted in transit using HTTPS / TLS.</li>
+        <li><strong>Cloud Infrastructure:</strong> Optional authentication and cloud data sync are powered by Google Firebase services, governed by Google's security and privacy standards.</li>
+      </ul>
+    </section>
 
-    <h2>7. Changes to This Policy</h2>
-    <p>We may update this Privacy Policy periodically. Updates will be posted on this page with the revised effective date.</p>
+    <section id="delete-account" class="delete-section">
+      <h2>5. Account &amp; Data Deletion Policy</h2>
+      <p>
+        You have full control over your <strong>SiteBook</strong> account and associated data. You can permanently delete your account and all cloud-synced records at any time using either of the two methods below.
+      </p>
 
-    <h2>8. Contact Us</h2>
-    <p>For any privacy questions or support requests, contact us at <a href="mailto:shreeinfotechgo@gmail.com">shreeinfotechgo@gmail.com</a>.</p>
+      <h3>Method 1: Delete Directly Inside the SiteBook App (Instant)</h3>
+      <ol>
+        <li>Open the <strong>SiteBook</strong> app on your device and ensure you are signed in.</li>
+        <li>Open the side menu (<strong>☰</strong>) and go to <strong>Settings &amp; Security (அமைப்புகள் &amp; பாதுகாப்பு)</strong>.</li>
+        <li>Scroll to the <strong>Cloud Account &amp; Live Sync</strong> card.</li>
+        <li>Tap <strong>Delete Account (கணக்கை நிரந்தரமாக நீக்கு)</strong> and confirm.</li>
+      </ol>
+      <p>Your Firebase authentication account and all cloud-synced SiteBook data will be permanently deleted immediately.</p>
 
-    <div class="footer">&copy; 2026 SiteBook. All rights reserved.</div>
+      <h3>Method 2: Request Deletion via Web / Email (If You Uninstalled the App)</h3>
+      <p>
+        If you no longer have the SiteBook app installed, you can request permanent account and cloud data deletion by emailing us from your registered email address:
+      </p>
+      <a class="btn-del" href="mailto:shreeinfotechgo@gmail.com?subject=SiteBook%20Account%20Deletion%20Request&body=Hello%20SiteBook%20Team%2C%0A%0APlease%20permanently%20delete%20my%20SiteBook%20account%20and%20all%20associated%20cloud%20data.%0A%0ARegistered%20Email%3A%20%0A%0AThank%20you.">
+        Request Account Deletion via Email
+      </a>
+
+      <h3>What Data Is Deleted &amp; Retention Period</h3>
+      <ul>
+        <li><strong>Permanently Deleted:</strong> Your registered email address, login credentials, and all synced cloud SiteBook records (sites, accounts, labour, materials, M-Book, suspense, personal ledgers, DPRs, and reminders).</li>
+        <li><strong>Local Device Data:</strong> Data stored locally on your phone can be erased anytime by clearing app data in Android Settings or uninstalling SiteBook.</li>
+        <li><strong>Retention Timeline:</strong> In-app deletion is immediate. Email deletion requests are verified and permanently completed within <strong>7 business days</strong>. No personal or business data is retained after deletion.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>6. Children's Privacy</h2>
+      <p>
+        SiteBook is a business and engineering utility intended for users aged <strong>18 and older</strong>. We do not knowingly collect personal information from children under 13 (or the applicable age of digital consent). If you believe a child has provided personal data, please contact us so we can promptly delete it.
+      </p>
+    </section>
+
+    <section>
+      <h2>7. Changes to This Privacy Policy</h2>
+      <p>
+        We may update this Privacy Policy periodically to reflect app improvements or legal requirements. Any changes will be posted on this page with an updated Effective Date.
+      </p>
+    </section>
+
+    <section id="contact">
+      <h2>8. Contact Us</h2>
+      <p>
+        If you have questions about this Privacy Policy, your data, or account deletion, please contact us at:<br>
+        <strong>Email:</strong> <a class="btn-mail" href="mailto:shreeinfotechgo@gmail.com">shreeinfotechgo@gmail.com</a><br>
+        <strong>App:</strong> SiteBook (<code>com.sitebook.assistant</code>)
+      </p>
+    </section>
+
+    <footer>
+      &copy; 2026 SiteBook. All rights reserved.
+    </footer>
   </div>
 </body>
 </html>
